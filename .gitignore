@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# macOS
+.DS_Store
+
+# Android/IntelliJ
+# File build và cấu hình cá nhân của Android Studio
+android/.idea
+android/.gradle
+android/build/
+android/app/build/
+android/local.properties
+android/app/build.gradle.local
+*.iml
+*.keystore
+
+# iOS/Xcode
+# File build và cấu hình cá nhân của Xcode
+ios/build/
+ios/Pods/
+ios/Podfile.lock
+*.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata
+
+# React Native & Metro Bundler
+.expo/
+.rncache
+__tests__/__snapshots__/
+
+# Môi trường (Environment variables)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
